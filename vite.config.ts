@@ -13,6 +13,9 @@ export default defineConfig({
 
 			adapter: adapter(),
 
+			// Inline small stylesheets to avoid blocking requests on the first page load.
+			inlineStyleThreshold: 16_384,
+
 			prerender: {
 				entries: ['*'],
 				handleHttpError: 'warn',
